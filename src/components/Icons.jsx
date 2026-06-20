@@ -6,6 +6,7 @@ const paths = {
   keyboard: ['M3 6h18v12H3z', 'M7 10h.01M10 10h.01M13 10h.01M16 10h.01M7 14h10'],
   layers: ['M12 3 3 8l9 5 9-5-9-5Z', 'M3 13l9 5 9-5', 'M3 17l9 5 9-5'],
   server: ['M4 5h16v5H4z', 'M4 14h16v5H4z', 'M8 7h.01M8 16h.01'],
+  utensils: ['M4 3v8', 'M7 3v8', 'M5.5 3v18', 'M14 3v18', 'M14 3c3 0 5 2.5 5 6s-2 6-5 6'],
   spark: ['M12 2v6M12 16v6M2 12h6M16 12h6', 'm5 5 4 4M15 15l4 4M19 5l-4 4M9 15l-4 4'],
   mail: ['M4 6h16v12H4z', 'm4 7 8 6 8-6'],
   linkedin: ['M6 10v8', 'M10 18v-4a3 3 0 0 1 6 0v4', 'M6 6h.01', 'M3 3h18v18H3z'],
@@ -20,6 +21,8 @@ const paths = {
 };
 
 export function Icon({ name, className = 'h-5 w-5' }) {
+  const iconPaths = paths[name] ?? paths.code;
+
   return (
     <svg
       className={className}
@@ -31,7 +34,7 @@ export function Icon({ name, className = 'h-5 w-5' }) {
       strokeLinejoin="round"
       aria-hidden="true"
     >
-      {paths[name].map((d) => (
+      {iconPaths.map((d) => (
         <path key={d} d={d} />
       ))}
     </svg>
