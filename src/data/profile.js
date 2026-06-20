@@ -6,6 +6,12 @@ export const profile = {
   email: 'yashwanthgoud1369@gmail.com',
   linkedin: 'https://www.linkedin.com/in/yashwanth1369',
   github: 'https://github.com/yashuthigulla',
+  // To change the resume later, update this object and place the PDF in public/resume/.
+  resume: {
+    label: 'Resume',
+    url: '/resume/Yashwanth_Resume.pdf',
+    fileName: 'Yashwanth_Resume.pdf',
+  },
   statement:
     'I build React interfaces, React Native screens, Python + DSA foundations, FastAPI backends, REST APIs, and MySQL-connected product workflows.',
 };

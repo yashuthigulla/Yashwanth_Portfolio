@@ -7,7 +7,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-ink/10 bg-white/75 backdrop-blur-xl">
       <nav className="container-shell flex h-[72px] min-w-0 items-center justify-between gap-4">
         <a className="flex min-w-0 items-center gap-3 font-black text-ink" href="#home">
-          <span className="grid h-11 w-11 place-items-center rounded-lg border border-teal/20 bg-white/80 font-display text-lg shadow-lift">
+          <span className="brand-mark grid h-11 w-11 place-items-center rounded-lg border border-teal/20 bg-white/80 font-display text-lg shadow-lift">
             YT
           </span>
           <span className="hidden sm:block">{profile.name}</span>

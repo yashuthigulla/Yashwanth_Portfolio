@@ -1,6 +1,7 @@
 import { profile } from '../data/profile.js';
 import { Icon } from './Icons.jsx';
-import { HeroVisual } from './HeroVisual.jsx';
+import { HeroPhoto } from './HeroPhoto.jsx';
+import { TextType } from './TextType.jsx';
 
 const metrics = [
   { value: '5+', label: 'Responsive web apps' },
@@ -15,6 +16,8 @@ const profileCards = [
   ['Best fit', 'SDE roles, UI builds, API work'],
 ];
 
+const heroRoles = ['React Developer', 'Frontend Developer', 'Software Developer'];
+
 export function Hero() {
   return (
     <section id="home" className="container-shell grid min-h-[calc(100vh-72px)] gap-8 py-10 lg:grid-cols-[1fr_0.92fr] lg:items-center">
@@ -24,21 +27,30 @@ export function Hero() {
           {profile.location}
         </div>
         <div>
-          <h1 className="max-w-4xl font-display text-[clamp(3rem,8.6vw,7.2rem)] font-extrabold leading-[0.9] text-ink">
+          <h1 className="animated-gradient-text max-w-4xl font-display text-[clamp(3rem,8.6vw,7.2rem)] font-extrabold leading-[0.9]">
             {profile.name}
           </h1>
-          <p className="mt-5 text-xl font-black text-copper md:text-2xl">{profile.role}</p>
+          <TextType
+            as="p"
+            text={heroRoles}
+            typingSpeed={70}
+            deletingSpeed={34}
+            pauseDuration={1450}
+            className="mt-5 min-h-[2rem] text-xl font-black text-copper md:min-h-[2.25rem] md:text-2xl"
+            cursorClassName="text-plum"
+            aria-label={`${profile.role}: ${heroRoles.join(', ')}`}
+          />
           <p className="mt-5 max-w-2xl text-lg leading-8 text-smoke">{profile.statement}</p>
         </div>
-        <div className="grid gap-3 sm:grid-cols-3">
+        <div className="grid gap-2 sm:grid-cols-3 sm:gap-3">
           {profileCards.map(([label, value]) => (
-            <div className="premium-card p-4" key={label}>
+            <div className="premium-card spotlight-surface p-3 sm:p-4" key={label}>
               <p className="text-[11px] font-black uppercase tracking-[0.16em] text-teal">{label}</p>
               <p className="mt-2 text-sm font-extrabold leading-6 text-ink">{value}</p>
             </div>
           ))}
         </div>
-        <div className="flex flex-wrap gap-3">
+        <div className="hero-actions">
           <a className="btn-primary" href="#projects">
             <Icon name="layers" className="h-4 w-4" />
             View Projects
@@ -47,17 +59,21 @@ export function Hero() {
             <Icon name="mail" className="h-4 w-4" />
             Contact Me
           </a>
+          <a className="btn-secondary" href={profile.resume.url} target="_blank" rel="noreferrer">
+            <Icon name="file" className="h-4 w-4" />
+            {profile.resume.label}
+          </a>
         </div>
-        <div className="grid gap-3 sm:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:gap-3">
           {metrics.map((metric) => (
-            <div className="premium-card p-4" key={metric.label}>
-              <strong className="block text-2xl font-black text-ink">{metric.value}</strong>
-              <span className="mt-1 block text-xs font-bold leading-5 text-smoke">{metric.label}</span>
+            <div className="premium-card spotlight-surface p-3 sm:p-4" key={metric.label}>
+              <strong className="block text-xl font-black text-ink sm:text-2xl">{metric.value}</strong>
+              <span className="mt-1 block text-[11px] font-bold leading-5 text-smoke sm:text-xs">{metric.label}</span>
             </div>
           ))}
         </div>
       </div>
-      <HeroVisual />
+      <HeroPhoto />
     </section>
   );
 }
