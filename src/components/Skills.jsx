@@ -8,7 +8,7 @@ export function Skills() {
       <div className="container-shell">
         <SectionHeader
           title="Technical Capabilities"
-          copy="A focused stack spanning frontend interfaces, mobile development, Python fundamentals, FastAPI backends, REST APIs, MySQL, and computer vision prototypes."
+          copy="A practical engineering stack covering full-stack web development, mobile UI, secure API design, relational databases, deployment tooling, and core software fundamentals."
         />
         <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
           {skillGroups.map((group) => (

@@ -3,7 +3,23 @@ import { Icon } from './Icons.jsx';
 
 const contactSkills = ['React', 'React Native', 'Python + DSA', 'FastAPI', 'REST APIs', 'MySQL'];
 
+function getWhatsAppHref() {
+  const phoneNumber = profile.whatsappNumber?.replace(/\D/g, '');
+
+  if (!phoneNumber || phoneNumber.length < 8) {
+    return '';
+  }
+
+  const message = encodeURIComponent(
+    `Hi Yashwanth, I visited your portfolio and would like to talk about your work.`,
+  );
+
+  return `https://wa.me/${phoneNumber}?text=${message}`;
+}
+
 export function Contact() {
+  const whatsappHref = getWhatsAppHref();
+
   const handleSubmit = (event) => {
     event.preventDefault();
     const form = new FormData(event.currentTarget);
@@ -20,7 +36,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="section-tight reveal-up delay-300 pb-14">
+    <section id="contact" className="section-tight reveal-up delay-300 pb-12">
       <div className="container-shell">
         <div className="premium-card relative overflow-hidden p-6 md:p-9">
           <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-ink via-teal to-copper" />
@@ -40,20 +56,14 @@ export function Contact() {
                   </span>
                 ))}
               </div>
-              <div className="mt-7 grid gap-3 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
-                <a className="btn-primary" href={`mailto:${profile.email}`}>
-                  <Icon name="mail" className="h-4 w-4" />
-                  Email
-                </a>
-                <a className="btn-secondary" href={profile.linkedin} target="_blank" rel="noreferrer">
-                  <Icon name="linkedin" className="h-4 w-4" />
-                  LinkedIn
-                </a>
-                <a className="btn-secondary" href={profile.github} target="_blank" rel="noreferrer">
-                  <Icon name="github" className="h-4 w-4" />
-                  GitHub
-                </a>
-              </div>
+              {whatsappHref ? (
+                <div className="mt-7 ">
+                  <a className="btn-secondary" href={whatsappHref} target="_blank" rel="noreferrer">
+                    <Icon name="chat" className="h-4 w-4" />
+                    WhatsApp
+                  </a>
+                </div>
+              ) : null}
             </div>
             <form className="rounded-[10px] border border-white/70 bg-white/70 p-5 shadow-lift backdrop-blur" onSubmit={handleSubmit}>
               <div className="grid gap-4 sm:grid-cols-2">

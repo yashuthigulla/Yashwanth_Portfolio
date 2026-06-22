@@ -11,16 +11,16 @@ const metrics = [
 ];
 
 const profileCards = [
-  ['Primary stack', 'React, React Native, FastAPI'],
-  ['Backend focus', 'Python, DSA, REST APIs, MySQL'],
-  ['Best fit', 'SDE roles, UI builds, API work'],
+  ['Primary stack', 'React, React Native, FastAPI, JavaScript, TypeScript'],
+  ['Backend focus', 'Python, REST APIs, JWT Authentication, MySQL'],
+  ['Best fit','SDE roles, frontend engineering, and API-driven web applications'],
 ];
 
-const heroRoles = ['React Developer', 'Frontend Developer', 'Software Developer'];
+const heroRoles = ['Web Developer','Mobile App Developer', 'Frontend Developer', 'Software Developer'];
 
 export function Hero() {
   return (
-    <section id="home" className="container-shell grid min-h-[calc(100vh-72px)] gap-8 py-10 lg:grid-cols-[1fr_0.92fr] lg:items-center">
+    <section id="home" className="container-shell grid min-h-[calc(100vh-72px)] gap-8 py-8 lg:grid-cols-[1fr_0.92fr] lg:items-center">
       <div className="reveal-up space-y-7">
         <div className="inline-flex items-center gap-2 rounded-full border border-teal/15 bg-white/70 px-4 py-2 text-xs font-black uppercase tracking-[0.16em] text-teal shadow-lift backdrop-blur">
           <span className="h-2 w-2 rounded-full bg-teal" />

@@ -4,6 +4,8 @@ import { profile } from '../data/profile.js';
 import { Icon } from './Icons.jsx';
 import { SectionHeader } from './SectionHeader.jsx';
 
+const featuredProjectCount = 3;
+
 function getProjectRequestHref(title) {
   const subject = encodeURIComponent(`Project discussion: ${title}`);
   const body = encodeURIComponent(`Hi Yashwanth,\n\nI would like to discuss your ${title} project.\n\n`);
@@ -12,15 +14,22 @@ function getProjectRequestHref(title) {
 
 export function Projects() {
   const [filter, setFilter] = useState('All');
+  const [showAllProjects, setShowAllProjects] = useState(false);
   const categories = useMemo(() => ['All', ...new Set(projects.map((project) => project.category))], []);
-  const visibleProjects = filter === 'All' ? projects : projects.filter((project) => project.category === filter);
+  const hasMoreProjects = projects.length > featuredProjectCount;
+  const visibleProjects =
+    filter === 'All'
+      ? showAllProjects
+        ? projects
+        : projects.slice(0, featuredProjectCount)
+      : projects.filter((project) => project.category === filter);
   const gridClass = filter === 'All' ? 'md:grid-cols-2 xl:grid-cols-3' : 'justify-center sm:grid-cols-[minmax(280px,440px)]';
 
   return (
     <section id="projects" className="section-tight reveal-up delay-200">
       <div className="container-shell">
         <SectionHeader
-          title="Selected Projects"
+          title="Featured Projects"
           copy="A simple view of the work I have built across web, mobile, backend, and Python projects."
           action={
             <div className="flex flex-wrap gap-2 md:justify-end">
@@ -80,6 +89,15 @@ export function Projects() {
             </article>
           ))}
         </div>
+
+        {filter === 'All' && hasMoreProjects && (
+          <div className="mt-6 flex justify-center">
+            <button className="btn-secondary" type="button" onClick={() => setShowAllProjects((current) => !current)}>
+              <Icon name="arrow" className={`h-4 w-4 transition duration-200 ${showAllProjects ? '-rotate-90' : 'rotate-90'}`} />
+              {showAllProjects ? 'Show Featured Projects' : 'View All Projects'}
+            </button>
+          </div>
+        )}
       </div>
     </section>
   );

@@ -2,22 +2,22 @@
 // Cards, filters, and project actions are generated from this array.
 export const projects = [
   {
-  title: 'RestaurantOS',
-  description:
-    'Built a full-stack restaurant management platform with role-based authentication, POS billing, financial analytics, expense tracking, and real-time dashboard insights for restaurant operations.',
-  techStack: ['React.js', 'TypeScript', 'FastAPI', 'Python', 'MySQL', 'JWT', 'Tailwind CSS', 'Recharts'],
-  thumbnail: 'from-ink via-orange to-teal',
-  liveLink: 'https://restaurantosfrontend.vercel.app/',
-  githubLink: 'https://github.com/yashuthigulla/RestaurantOS',
-  category: 'Full Stack',
-  slug: 'restaurantos',
-  icon: 'utensils',
-  metrics: [
-    { value: '180+', label: 'Days of seeded business data' },
-    { value: '2', label: 'Role-based user flows' },
-    { value: '6+', label: 'Core modules built' },
-  ],
-},
+    title: 'RestaurantOS',
+    description:
+      'Built a full-stack restaurant management platform with role-based authentication, POS billing, financial analytics, expense tracking, and real-time dashboard insights for restaurant operations.',
+    techStack: ['React.js', 'TypeScript', 'FastAPI', 'Python', 'MySQL', 'JWT', 'Tailwind CSS', 'Recharts'],
+    thumbnail: 'from-ink via-orange to-teal',
+    liveLink: 'https://restaurantosfrontend.vercel.app/',
+    githubLink: 'https://github.com/yashuthigulla/RestaurantOS',
+    category: 'Full Stack',
+    slug: 'restaurantos',
+    icon: 'utensils',
+    metrics: [
+      { value: '180+', label: 'Days of seeded business data' },
+      { value: '2', label: 'Role-based user flows' },
+      { value: '6+', label: 'Core modules built' },
+    ],
+  },
   {
     title: 'Responsive Product Interfaces',
     description:
@@ -53,22 +53,22 @@ export const projects = [
   //   ],
   // },
   {
-  title: 'Swachify',
-  description:
-    'Developed a smart waste management platform enabling real-time waste collection monitoring, workforce tracking, route optimization, and offline-first mobile operations for efficient municipal waste management.',
-  techStack: ['React Native', 'Flutter', '.NET Core', 'Firebase', 'Google Maps API'],
-  thumbnail: 'from-plum via-ink to-copper',
-  liveLink: null,
-  githubLink: 'https://github.com/yashuthigulla',
-  category: 'Mobile ',
-  slug: 'swachify',
-  icon: 'mobile',
-  metrics: [
-    { value: '100%', label: 'Offline field operations support' },
-    { value: 'Real-time', label: 'Collection tracking' },
-    { value: 'GPS', label: 'Route monitoring system' },
-  ],
-},
+    title: 'Swachify',
+    description:
+      'Developed a smart waste management platform enabling real-time waste collection monitoring, workforce tracking, route optimization, and offline-first mobile operations for efficient municipal waste management.',
+    techStack: ['React Native', 'Flutter', '.NET Core', 'Firebase', 'Google Maps API'],
+    thumbnail: 'from-plum via-ink to-copper',
+    liveLink: null,
+    githubLink: 'https://github.com/yashuthigulla',
+    category: 'Mobile',
+    slug: 'swachify',
+    icon: 'mobile',
+    metrics: [
+      { value: '100%', label: 'Offline field operations support' },
+      { value: 'Real-time', label: 'Collection tracking' },
+      { value: 'GPS', label: 'Route monitoring system' },
+    ],
+  },
   {
     title: 'FastAPI MySQL Backend API',
     description:

@@ -2,8 +2,10 @@ export const profile = {
   name: 'Yashwanth Thigulla',
   fullName: 'Thigulla Yashwanth Goud',
   role: 'Software Development Engineer',
-  location: 'Greater Hyderabad Area',
+  location: ' Hyderabad ',
   email: 'yashwanthgoud1369@gmail.com',
+  // Add only a public/business number with country code to show the WhatsApp quick-contact button.
+  whatsappNumber: '919676556017',
   linkedin: 'https://www.linkedin.com/in/yashwanth1369',
   github: 'https://github.com/yashuthigulla',
   // To change the resume later, update this object and place the PDF in public/resume/.
@@ -18,28 +20,28 @@ export const profile = {
 
 export const skillGroups = [
   {
-    title: 'Frontend Engineering',
+    title: 'Programming & CS Fundamentals',
     icon: 'layers',
-    copy: 'React interfaces with responsive layouts, reusable UI cards, clean state, and recruiter-ready polish.',
-    skills: ['React.js', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'Responsive UI'],
+    copy: 'Strong programming foundation with problem-solving, debugging, version control, and data structures and algorithms practice.',
+    skills: ['Python', 'JavaScript', 'TypeScript', 'C', 'Java Basics', 'DSA', 'Debugging', 'Version Control'],
   },
   {
-    title: 'Mobile Apps',
+    title: 'Frontend & Mobile Development',
     icon: 'mobile',
-    copy: 'React Native screens and shared app workflows with API-connected product behavior.',
-    skills: ['React Native', 'Mobile UI', 'API Integration', 'Shared Codebase'],
+    copy: 'Responsive, component-driven user interfaces for web and mobile using modern React tooling and clean UI implementation.',
+    skills: ['React.js', 'React Native', 'HTML5', 'CSS3', 'Tailwind CSS', 'Vite', 'Responsive Design', 'API Integration'],
   },
   {
-    title: 'Backend + DSA',
+    title: 'Backend & API Engineering',
     icon: 'server',
-    copy: 'Python fundamentals, DSA practice, FastAPI backend routes, REST APIs, and MySQL integration.',
-    skills: ['Python', 'DSA', 'FastAPI', 'REST APIs', 'MySQL', '.NET'],
+    copy: 'Backend development with REST API design, authentication, authorization, structured data handling, and production-ready endpoint workflows.',
+    skills: ['FastAPI', 'REST APIs', 'JWT Auth', 'RBAC', 'SQLAlchemy', 'Node.js', 'Authentication', 'Authorization'],
   },
   {
-    title: 'AI / Computer Vision',
-    icon: 'spark',
-    copy: 'OpenCV prototypes that connect real-world input to useful interaction patterns.',
-    skills: ['OpenCV', 'Python', 'Gesture Input', 'Real-time Processing'],
+    title: 'Databases, Tools & Deployment',
+    icon: 'database',
+    copy: 'Relational database design, CRUD workflows, API testing, documentation tools, deployment platforms, and collaborative development practices.',
+    skills: ['MySQL', 'Relational Design', 'Schema Design', 'CRUD', 'Git', 'GitHub', 'Postman', 'Swagger', 'Render', 'Railway', 'Vercel'],
   },
 ];
 

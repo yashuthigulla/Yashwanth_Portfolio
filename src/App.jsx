@@ -5,6 +5,7 @@ import { Header } from './components/Header.jsx';
 import { Hero } from './components/Hero.jsx';
 import { Projects } from './components/Projects.jsx';
 import { Skills } from './components/Skills.jsx';
+import { Testimonials } from './components/Testimonials.jsx';
 import { profile } from './data/profile.js';
 
 export default function App() {
@@ -22,6 +23,7 @@ export default function App() {
         <Skills />
         <Experience />
         <Projects />
+        <Testimonials />
         <Contact />
       </main>
       <footer className="border-t border-ink/10 bg-white/35 py-6 text-center text-sm font-semibold text-smoke backdrop-blur">

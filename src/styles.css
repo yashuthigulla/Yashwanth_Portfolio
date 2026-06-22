@@ -98,6 +98,16 @@
   }
 }
 
+@keyframes testimonial-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 @layer components {
   .container-shell {
     width: min(1120px, calc(100% - 32px));
@@ -105,7 +115,7 @@
   }
 
   .section-tight {
-    @apply py-12 md:py-16;
+    @apply py-9 md:py-12;
   }
 
   .reveal-up {
@@ -289,6 +299,54 @@
 
   .project-metrics span {
     @apply mt-1 block text-[10px] font-bold leading-4 text-smoke;
+  }
+
+  .testimonial-marquee {
+    @apply -mx-4 overflow-hidden px-4 pb-4 pt-1;
+    mask-image: linear-gradient(to right, transparent 0, #000 7%, #000 93%, transparent 100%);
+  }
+
+  .testimonial-track {
+    display: flex;
+    width: max-content;
+    animation: testimonial-marquee 34s linear infinite;
+    will-change: transform;
+  }
+
+  .testimonial-marquee:hover .testimonial-track,
+  .testimonial-marquee:focus-within .testimonial-track {
+    animation-play-state: paused;
+  }
+
+  .testimonial-group {
+    @apply flex shrink-0 gap-4 pr-4;
+  }
+
+  .testimonial-card {
+    @apply flex min-h-[320px] w-[min(86vw,360px)] shrink-0 flex-col rounded-[10px] border border-white/70 bg-white/[0.86] p-5 shadow-lift backdrop-blur transition duration-300 ease-out md:w-[390px];
+    box-shadow: 0 18px 48px rgba(17, 24, 39, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  }
+
+  .testimonial-card:hover,
+  .testimonial-card:focus-within {
+    @apply -translate-y-1.5 border-teal/35 shadow-premium;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .testimonial-marquee {
+      overflow-x: auto;
+      mask-image: none;
+      scrollbar-width: none;
+    }
+
+    .testimonial-marquee::-webkit-scrollbar {
+      display: none;
+    }
+
+    .testimonial-track {
+      animation: none !important;
+      transform: none !important;
+    }
   }
 
   .btn-primary {

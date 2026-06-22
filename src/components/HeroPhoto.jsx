@@ -19,9 +19,9 @@ export function HeroPhoto() {
       </div>
 
       <figcaption className="relative mt-4 rounded-2xl border border-white/75 bg-white/80 p-4 shadow-lift backdrop-blur">
-        <p className="text-[10px] font-black uppercase tracking-[0.2em] text-teal">Available for opportunities</p>
-        <p className="mt-2 text-lg font-black text-ink">React + Frontend + Software</p>
-        <p className="mt-1 text-sm font-semibold leading-6 text-smoke">Building clean interfaces and practical web apps.</p>
+        <p className="text-[10px] font-black uppercase tracking-[0.2em] text-ink">Available for opportunities</p>
+        {/* <p className="mt-2 text-lg font-black text-ink">React + Frontend + Software</p> */}
+        <p className="mt-1 text-sm font-semibold leading-6 text-smoke">Software development roles, React/frontend projects, API integration work, and full-stack web application development.</p>
       </figcaption>
     </figure>
   );
